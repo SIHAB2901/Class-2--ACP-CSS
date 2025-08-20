@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My World</title>
+    <style>
+        body {
+            background-image: url("zoro.jpg");
+            background-repeat: 1-repeat;
+            background-position: top left;
+            background-attachment: scroll;
+        }
+
+        @keyframes grad2 {
+            0% {
+                background-color: red;
+            }
+
+            25% {
+                background-color: orangered;
+            }
+
+            50% {
+                background-color: green;
+            }
+
+            75% {
+                background-color: rgb(0, 162, 202);
+            }
+
+            100% {
+                background-color: blue;
+            }
+        }
+
+        .grad {
+            height: 400px;
+            width: 400px;
+            /* background: linear-gradient(to top right, red,orange); */
+            animation-name: grad2;
+            animation-duration: 10s;
+            animation-direction: bottom left;
+        }
+
+        .class1 {
+            position: static;
+        }
+    </style>
+</head>
+
+<body>
+    <p>
+    <h1 class="class1">Anime World</h1>
+    </p>
+    <p>
+    <h3>#“Anime is not just drawings; it’s emotions painted with colors, dreams woven into stories, and worlds where
+        imagination knows no limits.”<br><br>
+
+        #“The beauty of anime lies in how it turns simple frames into feelings that touch the soul.”<br><br>
+
+        #“Every anime carries a piece of art, a fragment of philosophy, and a universe of emotions.”<br><br>
+
+        #“Through anime, beauty is not only seen in characters, but in the struggles, the silence, and the unspoken
+        bonds.”<br><br>
+
+        #“Anime is a canvas where pain, hope, and dreams are drawn into eternal moments.”<br><br>
+
+        #“Every frame of anime is a poem, every story a universe, every character a heartbeat.”<br><br>
+
+        #“The beauty of anime is that it makes us feel nostalgia for worlds we’ve never lived in.”<br><br></h3>
+    </p>
+    <div class="grad"></div>
+    <div class="grad1"></div>
+</body>
+
+</html>
